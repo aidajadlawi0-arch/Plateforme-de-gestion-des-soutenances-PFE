@@ -1,0 +1,84 @@
+App {
+  width: 100vw;
+  height: 100vh;
+  margin: 0;
+  padding: 0;
+}
+html, body, #root {
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+/* Styles pour le layout principal */
+body {
+  background-color: #f1f5f9;
+  font-family: "Segoe UI", sans-serif;
+}
+
+/* Layout */
+.app-layout {
+  display: flex;
+  min-height: calc(100vh - 56px); /* Assure que le contenu prend toute la hauteur restante après la navbar */
+}
+
+/* Sidebar */
+.sidebar {
+  width: 260px;
+  background: #0f172a; /* Fond sombre cohérent avec le login overlay */
+  color: #e5e7eb;
+  padding: 20px;
+  /* Ajout d'une ombre pour un effet de profondeur */
+  box-shadow: 4px 0 15px rgba(0, 0, 0, 0.3); 
+}
+
+.sidebar-header {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-weight: bold;
+  font-size: 18px;
+  margin-bottom: 30px;
+  color: #FFFFFF; /* Texte blanc pour meilleure visibilité */
+}
+
+.sidebar a {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  color: #cbd5e1;
+  padding: 10px 12px;
+  border-radius: 8px;
+  margin-bottom: 8px;
+  transition: all 0.2s ease;
+}
+
+.sidebar a:hover {
+  background-color: #1e293b; /* État survol légèrement plus clair */
+  color: #9A6528; /* Couleur or/brun pour le texte au survol */
+}
+
+.sidebar .nav-link.active {
+  background-color: #9A6528; /* Élément sélectionné utilise la couleur principale brun/or */
+  color: #FFFFFF;
+  font-weight: bold;
+}
+
+
+/* Content */
+.content {
+  flex: 1;
+  padding: 30px;
+  background: #f8fafc; /* Reste clair pour le contenu principal */
+}
+
+/* Styles pour la Navbar */
+.navbar {
+  background-color: #0f172a !important; /* Force la navbar à être du même sombre que la sidebar */
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.navbar .nav-link:hover {
+  color: #9A6528 !important;
+}
